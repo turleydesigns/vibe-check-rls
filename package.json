@@ -1,0 +1,41 @@
+{
+  "name": "vibe-check-rls",
+  "version": "0.1.0",
+  "description": "Read-only RLS audit for Supabase projects. Uses the public anon key to enumerate tables that leak data to unauthenticated users — exactly what a curious attacker would see.",
+  "bin": {
+    "vibe-check-rls": "bin/cli.js"
+  },
+  "main": "./lib/rls.js",
+  "scripts": {
+    "test": "node test/fixtures.test.js"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "bugs": {
+    "url": "https://github.com/turleydesigns/vibe-check-rls/issues"
+  },
+  "keywords": [
+    "supabase",
+    "rls",
+    "security",
+    "audit",
+    "row-level-security",
+    "anon-key",
+    "vibe-coding",
+    "pre-launch"
+  ],
+  "author": "Matt Turley <mt@uxcontinuum.com> (https://uxcontinuum.com/vibe-audit)",
+  "license": "MIT",
+  "homepage": "https://github.com/turleydesigns/vibe-check-rls#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/turleydesigns/vibe-check-rls.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
